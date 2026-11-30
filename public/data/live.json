@@ -2,14 +2,10 @@
   "version": 1,
   "reservoir": {
     "source": "dolulukorani.com · İSKİ verisi",
-    "fetchedAt": "2026-11-29T19:18:17.956Z",
-    "measuredOn": "2026-11-29",
-    "occupancy": 62.65,
+    "fetchedAt": "2026-11-30T11:41:45.653Z",
+    "measuredOn": "2026-11-30",
+    "occupancy": 65.1,
     "trend": [
-      {
-        "date": "2026-11-25",
-        "value": 61.84
-      },
       {
         "date": "2026-11-26",
         "value": 61.82
@@ -25,26 +21,22 @@
       {
         "date": "2026-11-29",
         "value": 62.65
+      },
+      {
+        "date": "2026-11-30",
+        "value": 65.1
       }
     ],
     "criticalDam": {
       "name": "Papuçdere",
-      "occupancy": 14.9,
-      "measuredOn": "2026-11-29"
+      "occupancy": 19.6,
+      "measuredOn": "2026-11-30"
     }
   },
   "forecast": {
     "source": "MGM servis.mgm.gov.tr",
-    "fetchedAt": "2026-11-29T19:18:17.956Z",
+    "fetchedAt": "2026-11-30T11:41:45.653Z",
     "days": [
-      {
-        "date": "2026-11-30",
-        "event": "Yağmurlu",
-        "code": "rain",
-        "rainSignal": true,
-        "low": 6,
-        "high": 8
-      },
       {
         "date": "2026-12-01",
         "event": "Yağmurlu",
@@ -59,7 +51,7 @@
         "code": "rain",
         "rainSignal": true,
         "low": 4,
-        "high": 9
+        "high": 8
       },
       {
         "date": "2026-12-03",
@@ -71,11 +63,19 @@
       },
       {
         "date": "2026-12-04",
-        "event": "Yağmurlu",
+        "event": "Hafif Yağmurlu",
         "code": "rain",
         "rainSignal": true,
         "low": 5,
-        "high": 9
+        "high": 10
+      },
+      {
+        "date": "2026-12-05",
+        "event": "Yağmurlu",
+        "code": "rain",
+        "rainSignal": true,
+        "low": 4,
+        "high": 8
       }
     ]
   },
@@ -83,16 +83,16 @@
     "level": "normal",
     "computedLevel": "normal",
     "since": "2026-10-16",
-    "measuredOn": "2026-11-29",
+    "measuredOn": "2026-11-30",
     "stale": false,
     "reasons": [],
     "held": false,
     "official": null,
     "indicators": {
-      "occupancy": 62.65,
-      "normal": 47.7,
-      "diff": 15,
-      "pace28": 8.94,
+      "occupancy": 65.1,
+      "normal": 47.8,
+      "diff": 17.3,
+      "pace28": 11.39,
       "readings28": 28,
       "daysTo20": null
     },
