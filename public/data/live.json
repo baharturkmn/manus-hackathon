@@ -2,7 +2,7 @@
   "version": 1,
   "reservoir": {
     "source": "dolulukorani.com · İSKİ verisi",
-    "fetchedAt": "2026-12-04T19:09:28.243Z",
+    "fetchedAt": "2026-12-05T01:50:57.901Z",
     "measuredOn": "2026-12-04",
     "occupancy": 72.34,
     "trend": [
@@ -35,11 +35,11 @@
   },
   "forecast": {
     "source": "MGM servis.mgm.gov.tr",
-    "fetchedAt": "2026-12-04T19:09:28.243Z",
+    "fetchedAt": "2026-12-05T01:50:57.901Z",
     "days": [
       {
         "date": "2026-12-05",
-        "event": "Yağmurlu",
+        "event": "Hafif Yağmurlu",
         "code": "rain",
         "rainSignal": true,
         "low": 4,
