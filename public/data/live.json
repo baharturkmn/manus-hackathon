@@ -2,14 +2,10 @@
   "version": 1,
   "reservoir": {
     "source": "dolulukorani.com · İSKİ verisi",
-    "fetchedAt": "2026-12-05T19:18:51.822Z",
-    "measuredOn": "2026-12-05",
-    "occupancy": 72.5,
+    "fetchedAt": "2026-12-06T10:27:26.496Z",
+    "measuredOn": "2026-12-06",
+    "occupancy": 73.01,
     "trend": [
-      {
-        "date": "2026-12-01",
-        "value": 66.8
-      },
       {
         "date": "2026-12-02",
         "value": 68.96
@@ -25,12 +21,16 @@
       {
         "date": "2026-12-05",
         "value": 72.5
+      },
+      {
+        "date": "2026-12-06",
+        "value": 73.01
       }
     ],
     "criticalDam": {
       "name": "Papuçdere",
-      "occupancy": 22.3,
-      "measuredOn": "2026-12-05"
+      "occupancy": 22.6,
+      "measuredOn": "2026-12-06"
     }
   },
   "forecast": {
@@ -83,16 +83,16 @@
     "level": "normal",
     "computedLevel": "normal",
     "since": "2026-10-16",
-    "measuredOn": "2026-12-05",
+    "measuredOn": "2026-12-06",
     "stale": false,
     "reasons": [],
     "held": false,
     "official": null,
     "indicators": {
-      "occupancy": 72.5,
-      "normal": 48.6,
-      "diff": 23.9,
-      "pace28": 10.57,
+      "occupancy": 73.01,
+      "normal": 48.9,
+      "diff": 24.2,
+      "pace28": 11.05,
       "readings28": 28,
       "daysTo20": null
     },
