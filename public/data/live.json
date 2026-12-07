@@ -2,14 +2,10 @@
   "version": 1,
   "reservoir": {
     "source": "dolulukorani.com · İSKİ verisi",
-    "fetchedAt": "2026-12-06T19:19:01.587Z",
-    "measuredOn": "2026-12-06",
-    "occupancy": 73.01,
+    "fetchedAt": "2026-12-07T11:38:39.676Z",
+    "measuredOn": "2026-12-07",
+    "occupancy": 74.07,
     "trend": [
-      {
-        "date": "2026-12-02",
-        "value": 68.96
-      },
       {
         "date": "2026-12-03",
         "value": 71.78
@@ -25,48 +21,44 @@
       {
         "date": "2026-12-06",
         "value": 73.01
+      },
+      {
+        "date": "2026-12-07",
+        "value": 74.07
       }
     ],
     "criticalDam": {
       "name": "Papuçdere",
-      "occupancy": 22.6,
-      "measuredOn": "2026-12-06"
+      "occupancy": 23,
+      "measuredOn": "2026-12-07"
     }
   },
   "forecast": {
     "source": "MGM servis.mgm.gov.tr",
-    "fetchedAt": "2026-12-06T19:19:01.587Z",
+    "fetchedAt": "2026-12-07T11:38:39.676Z",
     "days": [
-      {
-        "date": "2026-12-07",
-        "event": "Kar Yağışlı",
-        "code": "rain",
-        "rainSignal": true,
-        "low": 1,
-        "high": 3
-      },
       {
         "date": "2026-12-08",
         "event": "Karla Karışık Yağmurlu",
         "code": "rain",
         "rainSignal": true,
-        "low": 0,
-        "high": 5
+        "low": 1,
+        "high": 6
       },
       {
         "date": "2026-12-09",
-        "event": "Çok Bulutlu",
-        "code": "cloud",
-        "rainSignal": false,
-        "low": 3,
-        "high": 7
+        "event": "Yağmurlu",
+        "code": "rain",
+        "rainSignal": true,
+        "low": 4,
+        "high": 8
       },
       {
         "date": "2026-12-10",
         "event": "Yağmurlu",
         "code": "rain",
         "rainSignal": true,
-        "low": 4,
+        "low": 5,
         "high": 10
       },
       {
@@ -74,8 +66,16 @@
         "event": "Yağmurlu",
         "code": "rain",
         "rainSignal": true,
-        "low": 6,
+        "low": 7,
         "high": 10
+      },
+      {
+        "date": "2026-12-12",
+        "event": "Yağmurlu",
+        "code": "rain",
+        "rainSignal": true,
+        "low": 8,
+        "high": 11
       }
     ]
   },
@@ -83,16 +83,16 @@
     "level": "normal",
     "computedLevel": "normal",
     "since": "2026-10-16",
-    "measuredOn": "2026-12-06",
+    "measuredOn": "2026-12-07",
     "stale": false,
     "reasons": [],
     "held": false,
     "official": null,
     "indicators": {
-      "occupancy": 73.01,
-      "normal": 48.9,
-      "diff": 24.2,
-      "pace28": 11.05,
+      "occupancy": 74.07,
+      "normal": 49.1,
+      "diff": 25,
+      "pace28": 12.16,
       "readings28": 28,
       "daysTo20": null
     },
