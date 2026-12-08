@@ -2,7 +2,7 @@
   "version": 1,
   "reservoir": {
     "source": "dolulukorani.com · İSKİ verisi",
-    "fetchedAt": "2026-12-07T11:38:39.676Z",
+    "fetchedAt": "2026-12-08T02:06:57.894Z",
     "measuredOn": "2026-12-07",
     "occupancy": 74.07,
     "trend": [
@@ -35,14 +35,14 @@
   },
   "forecast": {
     "source": "MGM servis.mgm.gov.tr",
-    "fetchedAt": "2026-12-07T11:38:39.676Z",
+    "fetchedAt": "2026-12-08T02:06:57.894Z",
     "days": [
       {
         "date": "2026-12-08",
-        "event": "Karla Karışık Yağmurlu",
+        "event": "Kar Yağışlı",
         "code": "rain",
         "rainSignal": true,
-        "low": 1,
+        "low": 0,
         "high": 6
       },
       {
