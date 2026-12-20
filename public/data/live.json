@@ -2,14 +2,10 @@
   "version": 1,
   "reservoir": {
     "source": "dolulukorani.com · İSKİ verisi",
-    "fetchedAt": "2026-12-19T13:16:15.899Z",
-    "measuredOn": "2026-12-19",
-    "occupancy": 75.83,
+    "fetchedAt": "2026-12-20T13:24:50.383Z",
+    "measuredOn": "2026-12-20",
+    "occupancy": 75.34,
     "trend": [
-      {
-        "date": "2026-12-15",
-        "value": 78.17
-      },
       {
         "date": "2026-12-16",
         "value": 77.83
@@ -25,26 +21,22 @@
       {
         "date": "2026-12-19",
         "value": 75.83
+      },
+      {
+        "date": "2026-12-20",
+        "value": 75.34
       }
     ],
     "criticalDam": {
       "name": "Papuçdere",
-      "occupancy": 28.1,
-      "measuredOn": "2026-12-19"
+      "occupancy": 28.3,
+      "measuredOn": "2026-12-20"
     }
   },
   "forecast": {
     "source": "MGM servis.mgm.gov.tr",
-    "fetchedAt": "2026-12-19T13:16:15.899Z",
+    "fetchedAt": "2026-12-20T13:24:50.383Z",
     "days": [
-      {
-        "date": "2026-12-20",
-        "event": "Parçalı Bulutlu",
-        "code": "cloud",
-        "rainSignal": false,
-        "low": 11,
-        "high": 16
-      },
       {
         "date": "2026-12-21",
         "event": "Parçalı Bulutlu",
@@ -59,13 +51,13 @@
         "code": "rain",
         "rainSignal": true,
         "low": 9,
-        "high": 14
+        "high": 15
       },
       {
         "date": "2026-12-23",
-        "event": "Parçalı Bulutlu",
-        "code": "cloud",
-        "rainSignal": false,
+        "event": "Sağanak Yağışlı",
+        "code": "rain",
+        "rainSignal": true,
         "low": 9,
         "high": 15
       },
@@ -74,8 +66,16 @@
         "event": "Parçalı Bulutlu",
         "code": "cloud",
         "rainSignal": false,
+        "low": 8,
+        "high": 14
+      },
+      {
+        "date": "2026-12-25",
+        "event": "Sağanak Yağışlı",
+        "code": "rain",
+        "rainSignal": true,
         "low": 7,
-        "high": 13
+        "high": 11
       }
     ]
   },
@@ -83,16 +83,16 @@
     "level": "normal",
     "computedLevel": "normal",
     "since": "2026-10-16",
-    "measuredOn": "2026-12-19",
+    "measuredOn": "2026-12-20",
     "stale": false,
     "reasons": [],
     "held": false,
     "official": null,
     "indicators": {
-      "occupancy": 75.83,
-      "normal": 52.6,
-      "diff": 23.2,
-      "pace28": 15.08,
+      "occupancy": 75.34,
+      "normal": 53,
+      "diff": 22.4,
+      "pace28": 14.58,
       "readings28": 28,
       "daysTo20": null
     },
