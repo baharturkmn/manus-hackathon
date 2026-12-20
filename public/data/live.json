@@ -2,7 +2,7 @@
   "version": 1,
   "reservoir": {
     "source": "dolulukorani.com · İSKİ verisi",
-    "fetchedAt": "2026-12-20T18:28:25.457Z",
+    "fetchedAt": "2026-12-20T22:27:47.366Z",
     "measuredOn": "2026-12-20",
     "occupancy": 75.34,
     "trend": [
@@ -35,11 +35,11 @@
   },
   "forecast": {
     "source": "MGM servis.mgm.gov.tr",
-    "fetchedAt": "2026-12-20T18:28:25.457Z",
+    "fetchedAt": "2026-12-20T22:27:47.366Z",
     "days": [
       {
         "date": "2026-12-21",
-        "event": "Parçalı Bulutlu",
+        "event": "Çok Bulutlu",
         "code": "cloud",
         "rainSignal": false,
         "low": 11,
