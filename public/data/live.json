@@ -2,14 +2,10 @@
   "version": 1,
   "reservoir": {
     "source": "dolulukorani.com · İSKİ verisi",
-    "fetchedAt": "2026-12-21T19:03:22.225Z",
-    "measuredOn": "2026-12-21",
-    "occupancy": 74.87,
+    "fetchedAt": "2026-12-22T08:59:00.189Z",
+    "measuredOn": "2026-12-22",
+    "occupancy": 74.63,
     "trend": [
-      {
-        "date": "2026-12-17",
-        "value": 77.18
-      },
       {
         "date": "2026-12-18",
         "value": 76.51
@@ -25,17 +21,21 @@
       {
         "date": "2026-12-21",
         "value": 74.87
+      },
+      {
+        "date": "2026-12-22",
+        "value": 74.63
       }
     ],
     "criticalDam": {
       "name": "Papuçdere",
-      "occupancy": 28.7,
-      "measuredOn": "2026-12-21"
+      "occupancy": 28.8,
+      "measuredOn": "2026-12-22"
     }
   },
   "forecast": {
     "source": "MGM servis.mgm.gov.tr",
-    "fetchedAt": "2026-12-21T19:03:22.225Z",
+    "fetchedAt": "2026-12-22T08:59:00.189Z",
     "days": [
       {
         "date": "2026-12-22",
@@ -83,16 +83,16 @@
     "level": "normal",
     "computedLevel": "normal",
     "since": "2026-10-16",
-    "measuredOn": "2026-12-21",
+    "measuredOn": "2026-12-22",
     "stale": false,
     "reasons": [],
     "held": false,
     "official": null,
     "indicators": {
-      "occupancy": 74.87,
-      "normal": 53.3,
-      "diff": 21.5,
-      "pace28": 14.31,
+      "occupancy": 74.63,
+      "normal": 53.7,
+      "diff": 20.9,
+      "pace28": 13.25,
       "readings28": 28,
       "daysTo20": null
     },
