@@ -2,14 +2,10 @@
   "version": 1,
   "reservoir": {
     "source": "dolulukorani.com · İSKİ verisi",
-    "fetchedAt": "2026-12-22T22:01:32.673Z",
-    "measuredOn": "2026-12-22",
-    "occupancy": 74.63,
+    "fetchedAt": "2026-12-23T10:12:03.076Z",
+    "measuredOn": "2026-12-23",
+    "occupancy": 74.46,
     "trend": [
-      {
-        "date": "2026-12-18",
-        "value": 76.51
-      },
       {
         "date": "2026-12-19",
         "value": 75.83
@@ -25,26 +21,22 @@
       {
         "date": "2026-12-22",
         "value": 74.63
+      },
+      {
+        "date": "2026-12-23",
+        "value": 74.46
       }
     ],
     "criticalDam": {
       "name": "Papuçdere",
-      "occupancy": 28.8,
-      "measuredOn": "2026-12-22"
+      "occupancy": 29.3,
+      "measuredOn": "2026-12-23"
     }
   },
   "forecast": {
     "source": "MGM servis.mgm.gov.tr",
-    "fetchedAt": "2026-12-22T22:01:32.673Z",
+    "fetchedAt": "2026-12-23T10:12:03.076Z",
     "days": [
-      {
-        "date": "2026-12-23",
-        "event": "Sağanak Yağışlı",
-        "code": "rain",
-        "rainSignal": true,
-        "low": 10,
-        "high": 15
-      },
       {
         "date": "2026-12-24",
         "event": "Parçalı Bulutlu",
@@ -76,6 +68,14 @@
         "rainSignal": true,
         "low": 5,
         "high": 9
+      },
+      {
+        "date": "2026-12-28",
+        "event": "Yağmurlu",
+        "code": "rain",
+        "rainSignal": true,
+        "low": 6,
+        "high": 9
       }
     ]
   },
@@ -83,16 +83,16 @@
     "level": "normal",
     "computedLevel": "normal",
     "since": "2026-10-16",
-    "measuredOn": "2026-12-22",
+    "measuredOn": "2026-12-23",
     "stale": false,
     "reasons": [],
     "held": false,
     "official": null,
     "indicators": {
-      "occupancy": 74.63,
-      "normal": 53.7,
-      "diff": 20.9,
-      "pace28": 13.25,
+      "occupancy": 74.46,
+      "normal": 54.1,
+      "diff": 20.4,
+      "pace28": 12.62,
       "readings28": 28,
       "daysTo20": null
     },
