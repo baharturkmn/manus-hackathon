@@ -2,14 +2,10 @@
   "version": 1,
   "reservoir": {
     "source": "dolulukorani.com · İSKİ verisi",
-    "fetchedAt": "2026-12-27T16:16:15.811Z",
-    "measuredOn": "2026-12-27",
-    "occupancy": 73.72,
+    "fetchedAt": "2026-12-28T08:14:31.016Z",
+    "measuredOn": "2026-12-28",
+    "occupancy": 74.03,
     "trend": [
-      {
-        "date": "2026-12-23",
-        "value": 74.46
-      },
       {
         "date": "2026-12-24",
         "value": 74.18
@@ -25,13 +21,17 @@
       {
         "date": "2026-12-27",
         "value": 73.72
+      },
+      {
+        "date": "2026-12-28",
+        "value": 74.03
       }
     ],
     "criticalDam": null
   },
   "forecast": {
     "source": "MGM servis.mgm.gov.tr",
-    "fetchedAt": "2026-12-27T16:16:15.811Z",
+    "fetchedAt": "2026-12-28T08:14:31.016Z",
     "days": [
       {
         "date": "2026-12-28",
@@ -79,16 +79,16 @@
     "level": "normal",
     "computedLevel": "normal",
     "since": "2026-10-16",
-    "measuredOn": "2026-12-27",
+    "measuredOn": "2026-12-28",
     "stale": false,
     "reasons": [],
     "held": false,
     "official": null,
     "indicators": {
-      "occupancy": 73.72,
-      "normal": 55.6,
+      "occupancy": 74.03,
+      "normal": 55.9,
       "diff": 18.1,
-      "pace28": 11.07,
+      "pace28": 8.93,
       "readings28": 28,
       "daysTo20": null
     },
