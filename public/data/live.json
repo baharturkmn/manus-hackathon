@@ -2,14 +2,10 @@
   "version": 1,
   "reservoir": {
     "source": "dolulukorani.com · İSKİ verisi",
-    "fetchedAt": "2026-12-28T19:12:34.393Z",
-    "measuredOn": "2026-12-28",
-    "occupancy": 74.03,
+    "fetchedAt": "2026-12-29T11:07:22.116Z",
+    "measuredOn": "2026-12-29",
+    "occupancy": 74.37,
     "trend": [
-      {
-        "date": "2026-12-24",
-        "value": 74.18
-      },
       {
         "date": "2026-12-25",
         "value": 73.89
@@ -25,28 +21,24 @@
       {
         "date": "2026-12-28",
         "value": 74.03
+      },
+      {
+        "date": "2026-12-29",
+        "value": 74.37
       }
     ],
     "criticalDam": null
   },
   "forecast": {
     "source": "MGM servis.mgm.gov.tr",
-    "fetchedAt": "2026-12-28T19:12:34.393Z",
+    "fetchedAt": "2026-12-29T11:07:22.116Z",
     "days": [
-      {
-        "date": "2026-12-29",
-        "event": "Yağmurlu",
-        "code": "rain",
-        "rainSignal": true,
-        "low": 5,
-        "high": 10
-      },
       {
         "date": "2026-12-30",
         "event": "Parçalı Bulutlu",
         "code": "cloud",
         "rainSignal": false,
-        "low": 4,
+        "low": 5,
         "high": 11
       },
       {
@@ -62,16 +54,24 @@
         "event": "Parçalı Bulutlu",
         "code": "cloud",
         "rainSignal": false,
-        "low": 6,
-        "high": 11
+        "low": 8,
+        "high": 15
       },
       {
         "date": "2027-01-02",
         "event": "Parçalı Bulutlu",
         "code": "cloud",
         "rainSignal": false,
-        "low": 7,
-        "high": 11
+        "low": 10,
+        "high": 16
+      },
+      {
+        "date": "2027-01-03",
+        "event": "Parçalı Bulutlu",
+        "code": "cloud",
+        "rainSignal": false,
+        "low": 9,
+        "high": 15
       }
     ]
   },
@@ -79,16 +79,16 @@
     "level": "normal",
     "computedLevel": "normal",
     "since": "2026-10-16",
-    "measuredOn": "2026-12-28",
+    "measuredOn": "2026-12-29",
     "stale": false,
     "reasons": [],
     "held": false,
     "official": null,
     "indicators": {
-      "occupancy": 74.03,
-      "normal": 55.9,
-      "diff": 18.1,
-      "pace28": 8.93,
+      "occupancy": 74.37,
+      "normal": 56.1,
+      "diff": 18.3,
+      "pace28": 7.57,
       "readings28": 28,
       "daysTo20": null
     },
