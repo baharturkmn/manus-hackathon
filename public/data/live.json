@@ -31,7 +31,7 @@
   },
   "forecast": {
     "source": "MGM servis.mgm.gov.tr",
-    "fetchedAt": "2026-12-31T11:04:17.605Z",
+    "fetchedAt": "2026-12-31T18:50:07.465Z",
     "days": [
       {
         "date": "2027-01-01",
@@ -39,7 +39,7 @@
         "code": "cloud",
         "rainSignal": false,
         "low": 4,
-        "high": 13
+        "high": 14
       },
       {
         "date": "2027-01-02",
@@ -71,7 +71,7 @@
         "code": "rain",
         "rainSignal": true,
         "low": 6,
-        "high": 10
+        "high": 11
       }
     ]
   },
