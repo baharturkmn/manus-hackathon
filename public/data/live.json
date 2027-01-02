@@ -31,22 +31,14 @@
   },
   "forecast": {
     "source": "MGM servis.mgm.gov.tr",
-    "fetchedAt": "2027-01-01T23:44:13.023Z",
+    "fetchedAt": "2027-01-02T14:34:29.280Z",
     "days": [
-      {
-        "date": "2027-01-02",
-        "event": "Hafif Yağmurlu",
-        "code": "rain",
-        "rainSignal": true,
-        "low": 9,
-        "high": 15
-      },
       {
         "date": "2027-01-03",
         "event": "Parçalı Bulutlu",
         "code": "cloud",
         "rainSignal": false,
-        "low": 11,
+        "low": 12,
         "high": 15
       },
       {
@@ -70,8 +62,16 @@
         "event": "Yağmurlu",
         "code": "rain",
         "rainSignal": true,
-        "low": 7,
-        "high": 9
+        "low": 8,
+        "high": 10
+      },
+      {
+        "date": "2027-01-07",
+        "event": "Yağmurlu",
+        "code": "rain",
+        "rainSignal": true,
+        "low": 6,
+        "high": 8
       }
     ]
   },
